@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="assets/spacechakra-banner.gif" alt="SpaceChakra — indie games, source code, and creative work in a neon arcade world" width="100%">
+  <img src="assets/spacechakra-banner.gif" alt="SpaceChakra — arcade games, music, and audio tools in a neon arcade world" width="100%">
 </div>
 
 # Santiago Salvador / SpaceChakra
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=3CF0FF&center=true&vCenter=true&width=640&lines=Play+Zoe+Force;Tune+a+charango;Source+code+for+patrons" alt="Play Zoe Force. Tune a charango. Source code for patrons." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=3CF0FF&center=true&vCenter=true&width=640&lines=Play+Zoe+Force;Tune+a+charango;Make+music+with+MUSYNTH" alt="Play Zoe Force. Tune a charango. Make music with MUSYNTH." />
 </p>
 
 I'm a **designer who builds browser games and creative tools**: arcade combat, space shooters, music instruments, and experiments with sound. SpaceChakra is where I bring game design, code, art, and music together. I also explore NES game development. Everything below has a place you can play or try it.
@@ -61,4 +61,4 @@ More experiments are in the [SpaceChakra arcade](https://spacechakra.com) and on
 
 ### Around the web
 
-[SpaceChakra](https://spacechakra.com) · [YouTube](https://www.youtube.com/@spacechakra) · [itch.io](https://spacechakra.itch.io) · [Patreon](https://patreon.com/spacechakra) · [Contact](mailto:salvsantiago@gmail.com)
+[SpaceChakra](https://spacechakra.com) · [YouTube](https://www.youtube.com/@spacechakra) · [itch.io](https://spacechakra.itch.io) · [Contact](mailto:salvsantiago@gmail.com)
