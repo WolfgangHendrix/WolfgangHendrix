@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/spacechakra-banner.gif" alt="SpaceChakra — arcade games, music, and audio tools in a neon arcade world" width="100%">
+  <img src="assets/spacechakra-banner-inner-cosmos.gif" alt="SpaceChakra: arcade games, music, and audio tools. A cosmic stone face with a glowing sun core and golden orbit rings." width="100%">
 </div>
 
 # Santiago Salvador / SpaceChakra
