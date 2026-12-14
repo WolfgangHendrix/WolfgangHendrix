@@ -61,4 +61,4 @@ More experiments are in the [SpaceChakra arcade](https://spacechakra.com) and on
 
 ### Around the web
 
-[SpaceChakra](https://spacechakra.com) · [YouTube](https://www.youtube.com/@spacechakra) · [itch.io](https://spacechakra.itch.io) · [Contact](mailto:salvsantiago@gmail.com)
+[SpaceChakra](https://spacechakra.com) · [YouTube](https://www.youtube.com/@spacechakra) · [itch.io](https://spacechakra.itch.io) · [Contact](mailto:info@spacechakra.com)
